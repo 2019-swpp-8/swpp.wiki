@@ -7,9 +7,9 @@
     * 오지현, 김종진, 김동현, 이동민
 * Initialized project code with django/react boilerplate
     * 이동민
-* Began implementation of backend models and views
+* Began implementation of backend models and views: [#2](/2019-swpp-8/swpp/pull/2), [#5](/2019-swpp-8/swpp/pull/5)
     * 이동민, 김동현
-* Modularized backend code structure
+* Modularized backend code structure: [#3](/2019-swpp-8/swpp/issues/3)
     * 김동현
-* Introduce Continuous Integration with Travis-CI
+* Introduce Continuous Integration with Travis-CI: [#6](/2019-swpp-8/swpp/issues/6)
     * 이동민
