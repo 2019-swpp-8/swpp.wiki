@@ -62,7 +62,7 @@ Requirements and Specification 문서에서 구성했던 user interface는 다�
 시간대 매칭은 생각보다 복잡한 일인데, 먼저 시간대를 어떤 자료구조로 저장할 지 결정해야 한다. 튜터가 가능한 시간대를 일주일의 7개 요일에 대해 각각 하루를 30분 단위 48개 구간으로 쪼개서 가능한 여부를 64bit-int의 각 비트에 저장하고, 튜티가 원하는 시간대 역시 같은 방식으로 저장하면 둘을 bitwise-AND 연산한 결과가 공통으로 가능한 시간대가 된다. 이 때, 검색 설정에 총 시간(예: 총 3시간 이상)과 최소 단위시간(예: 튜터링 한 번에 최소 1시간)을 정할 수 있도록 하여 비현실적인 검색 결과가 나타나지 않도록 구현할 것이다.
 
 ### RESTful API
- 
+![](https://github.com/2019-swpp-8/swpp/blob/master/wiki/REST.png) 
 
 ## Implementation Plan
 구현해야 할 페이지는 크게 ‘Sign Up’, ‘Main’, ‘Profile’, ‘Search’, ‘Request Post’, ‘Request Detail’, ‘Inbox’가 있고, 이들 간에는 종속성이 있기에 개발 순서를 신중히 고려해야 한다. ‘Sign up’과 ‘Main’ 페이지 프론트엔드 구현 및 백엔드 API 구현의 마무리를 sprint 2에 하고, ‘Search’ 페이지의 구현을 sprint 3에 한 후, ‘Request Post’와 ‘Request Detail’ 페이지의 구현을 sprint 4에, ‘Inbox’와 (있다면) 추가로 필요한 페이지를 sprint 5에 구현할 계획이다.
