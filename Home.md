@@ -1,6 +1,6 @@
 # SWPP 8조 위키
 
-[Requirements and Specification Document](https://github.com/2019-swpp-8/swpp/wiki/[8조]-Requirments-and-Specification.pdf)
+[Requirements and Specification Document](https://github.com/2019-swpp-8/swpp/wiki/[8조]-Requirements-and-Specification.pdf)
 [Design and Planning Document](https://github.com/2019-swpp-8/swpp/wiki/Design-and-Planning-Document)
 
 ## Iteration 1
